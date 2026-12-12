@@ -1,0 +1,37 @@
+text,label
+The Sun is a star,TRUE
+The Earth revolves around the Sun,TRUE
+The Moon is a planet,FAKE
+Water freezes at 0 degrees Celsius,TRUE
+The Earth is flat,FAKE
+Humans can breathe underwater without equipment,FAKE
+India is in Asia,TRUE
+The Sun rises in the west,FAKE
+Plants need sunlight to grow,TRUE
+Humans have three hearts,FAKE
+The Pacific Ocean is the largest ocean,TRUE
+The Moon is made of cheese,FAKE
+Gravity pulls objects toward Earth,TRUE
+Humans can live without oxygen,FAKE
+Water boils at 100 degrees Celsius,TRUE
+Mars is closer to the Sun than Earth,TRUE
+The Sun revolves around Earth,FAKE
+Fish can normally breathe on land,FAKE
+The Earth has one natural Moon,TRUE
+Chocolate is a vegetable,FAKE
+A week has seven days,TRUE
+A year has twelve months,TRUE
+The Earth is larger than the Moon,TRUE
+Humans can fly without any equipment,FAKE
+Oxygen is necessary for normal human breathing,TRUE
+The Moon produces its own sunlight,FAKE
+The capital of India is New Delhi,TRUE
+The capital of India is Mumbai,FAKE
+The Earth is a planet,TRUE
+The Sun is a planet,FAKE
+The Eiffel Tower is in France,TRUE
+The Eiffel Tower is in Germany,FAKE
+Computers can think exactly like humans,FAKE
+Python is a programming language,TRUE
+Java is a programming language,TRUE
+The internet is a type of fruit,FAKE
